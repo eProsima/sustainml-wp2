@@ -72,3 +72,8 @@ predictor models, and the U-Net models and measurements it was trained on, devel
 (see its `README.md`, which also describes DFKI's demo files, not included here).
 `hw_provider_fpga/vendor/sustain_ml_predictor/xczu19eg-ffvb1517-2-i/unet_models_info.jsonl`, the architecture of each
 U-Net shown by the UI, is not part of DFKI's package: `hw_provider_fpga/generate_unet_models_info.py` writes it from the ONNX files.
+
+---
+
+<a href="https://sustainml.eu"><img src=".figures/eu_funded.png" align="left" hspace="8" vspace="2" height="60" ></a>
+This project has received funding from the European Union’s Horizon Europe research and innovation programme (HORIZON-CL4-2021-HUMAN-01) under grant agreement No 101070408.
