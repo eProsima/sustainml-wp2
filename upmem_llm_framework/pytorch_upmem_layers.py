@@ -285,7 +285,9 @@ def profiler_init():
     profiler = UPM_Profiler(options)
 
     # torch library
-    torch.nn.Module = UPM_Module
+    # torch.nn.Module itself is not replaced (UPM_Module adds nothing to it): transformers 5 loads
+    # the weights through Module.get_submodule(), which checks each layer against torch.nn.Module
+    # and fails for every layer when it is replaced
     torch.nn.Linear = UPM_Linear
     torch.nn.modules.linear.NonDynamicallyQuantizableLinear = (
         UPM_NonDynamicallyQuantizableLinear
